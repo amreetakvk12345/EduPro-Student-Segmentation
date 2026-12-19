@@ -1,0 +1,13 @@
+EDUPRO PROJECT EXPLANATION VIDEO SCRIPT (approx. 3 minutes)
+
+Hello, this is my Business Analyst internship project for EduPro, titled Student Segmentation and Personalized Course Recommendation System.
+
+The business problem is that one-size-fits-all course recommendations do not reflect different learner interests, learning levels or spending behaviour. The objective was to create learner profiles, identify behaviour-based segments and recommend relevant courses.
+
+The supplied dataset included 99 user records, 60 courses and 99 transactions. After checking the data, I found that the transactions represent 25 distinct learner IDs, but only 12 match the Users sheet. I documented this data-quality limitation and excluded names and email addresses from the analysis.
+
+I engineered features such as total courses, average spending, average course rating, category diversity, preferred category, preferred level and the ratio of beginner to advanced courses. I standardized the numerical features and applied K-Means clustering. I compared two and three clusters using silhouette scores and used hierarchical clustering as a validation check. The three-cluster solution is exploratory and has a modest silhouette score, so it should not be treated as a production-ready segmentation.
+
+For recommendations, the system excludes courses the learner has already taken and ranks the remaining courses using preferred category, preferred level, course rating and popularity within the learner's segment. The Streamlit dashboard lets a user select a learner, view their segment, explore segment comparisons and filter course recommendations by category and level.
+
+The main recommendations are to repair the learner ID mismatch, collect clicks and completion data, and run a controlled pilot before claiming engagement improvement. Thank you.

@@ -1,0 +1,11 @@
+INTERNSHIP EXPERIENCE & FEEDBACK VIDEO SCRIPT (personalize before recording)
+
+Hello, my name is [Your Name]. I completed the Business Analyst internship project with Unified Mentor. My project focused on student segmentation and personalized course recommendations for the EduPro online learning platform.
+
+During this project, I worked on understanding the business problem, examining the dataset, preparing learner-level features, exploring clustering techniques and building a dashboard to present the results. I learned how data quality affects analysis and why recommendations need to be evaluated using real user engagement outcomes.
+
+One important learning from this project was that a model's output should not be accepted without validation. I identified a mismatch between learner IDs in the user and transaction data and documented its impact on the results.
+
+The internship helped me strengthen my analytical thinking, data interpretation and practical understanding of business analytics. Thank you to Unified Mentor for the learning opportunity.
+
+[Before recording: replace the name placeholder and add only feedback that reflects your genuine experience.]
